@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button id="dark-toggle" aria-label="Toggle dark mode">🌙</button>
+        </nav>
+    </header>
+    <main>
+        <section id="home">
+            <h1>Welcome to My Portfolio</h1>
+            <p>Hi, I'm [Your Name]. This is my space on the web!</p>
+        </section>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I'm a passionate web developer with skills in HTML, CSS, and JavaScript. I love creating visually appealing and functional websites.</p>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-list">
+                <div class="project-card">
+                    
+                    <h3>DIGITAL CLOCK</h3>
+                    <p>The Digital Clock project is a simple yet effective web application that displays the current time in a digital format — showing hours, minutes, and seconds, updating every second in real time. It is built using HTML, CSS, and JavaScript, which together demonstrate the basics of web development and dynamic time-based updates.
+
+HTML is used to create the basic structure of the clock, defining where the time will appear on the webpage.
+
+CSS is responsible for the visual styling — giving the clock an attractive layout, colors, background, and font style, making it look like a real digital clock.
+
+JavaScript adds interactivity and functionality. It uses the built-in Date object to fetch the current time and the setInterval() function to update the time automatically every second..</p>
+                </div>
+                <div class="project-card">
+                   
+                    <h3>TO-DO LIST</h3>
+                    <p>The To-Do List project is a simple yet highly useful web application that allows users to add, manage, and delete daily tasks. It helps users stay organized by keeping track of their work, goals, and activities in a structured and easy-to-use interface. The project is developed using HTML, CSS, and JavaScript.
+
+HTML provides the basic layout and structure of the application. It defines the input field for adding tasks and a list area where tasks are displayed.
+
+CSS adds styling to make the app visually appealing. It enhances the layout with colors, spacing, typography, and responsive design so the interface looks clean and modern.
+
+JavaScript brings the application to life. It handles all the functionality such as adding new tasks, marking tasks as completed, and deleting tasks. It uses DOM manipulation to dynamically update the list in real time without reloading the page.
+
+This project helps beginners learn how to:
+
+Handle user input and events in JavaScript.
+
+Use local storage to save tasks even after refreshing the page (optional enhancement).
+
+Work with dynamic HTML updates using JavaScript.
+
+Build an interactive web application combining HTML, CSS, and JS..</p>
+                </div>
+                <div class="project-card">
+                    
+                    <h3>INTERACTIVE QUIZ SESSION</h3>
+                    <p>The Interactive Quiz Application is a fun and engaging web-based project that allows users to test their knowledge by answering multiple-choice questions. It is built using HTML, CSS, and JavaScript, and showcases how to create interactive, dynamic, and user-friendly web applications.
+
+HTML is used to design the basic structure of the quiz — including question text, answer options, navigation buttons (like Next, Previous, or Submit), and score display.
+
+CSS is used to style the quiz interface, giving it a clean and modern look with colors, fonts, and hover effects that make the experience visually appealing and easy to navigate.
+
+JavaScript adds the logic and interactivity. It dynamically loads questions, checks user-selected answers, keeps track of scores, and displays the final result at the end of the quiz. It also manages transitions between questions and provides instant feedback..</p>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>You can reach me via email at <a href="aayushisanwal04@gmail.com">aayushisanwal04@gmail.com</a>.</p>
+            <div class="map">
+                <!-- Google Maps Placeholder -->
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.017774870226!2d144.96305831531816!3d-37.81627997975153!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf0727c3edbe49a38!2sMelbourne%20VIC%2C%20Australia!5e0!3m2!1sen!2sin!4v1614144180310!5m2!1sen!2sin"
+                  width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 [Your Name]. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
